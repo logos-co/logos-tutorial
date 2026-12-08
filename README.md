@@ -2,6 +2,8 @@
 
 Tutorial series and reference documentation for building Logos modules.
 
+**Read online:** https://logos-co.github.io/logos-tutorial/
+
 ## Start Here
 
 **New to Logos?** Start with the developer guide -- it walks through creating, building, packaging, and running your first module:
